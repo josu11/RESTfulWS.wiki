@@ -1,11 +1,11 @@
-Acerca de
+# Acerca de
 RESTfulWS es un proyecto de servicios web desarrollado por Josué Rodríguez para la materia de computacion avanzada en java.
 
-Proyecto
+# Proyecto
 Descripción
 Servicios web para manejar archivos, directorios, usuarios y enviar notificaciones.
 
-Requerimientos
+# Requerimientos
 Java: jdk1.7+
 Servidor web: Apache Tomcat v8+
 Servidor DB: Simulación por medio de las clases en el paquete org.godhc.restfulws.repository
@@ -31,7 +31,8 @@ org.apache.logging.log4j
 org.aspectj
 org.glassfish.web
 org.springframework
-Clases
+
+# Clases
 org.godhc.restfulws.rest.DirectoryRest
 Clase @Controller que se encarga de los servicios web para el manejo de directorios.
 
@@ -138,7 +139,8 @@ POST .../api/v1/user username="user" password="pass" fullName="John Doe"
 void update(@PathVariable("username") String username, @RequestBody UserForm form)
 Modifica un usuario.
 PUT .../api/v1/user/{username} username="user" password="pass" fullName="John Doe"
-Guías
+
+# Guías
 Clonar el repositorio
 
 git clone https://github.com/josu11/RESTfulWS.git
